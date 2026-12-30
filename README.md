@@ -6,6 +6,7 @@ I am working towards becoming an AI researcher, and I do that work in the open. 
 
 | Project | What it is | Status |
 | --- | --- | --- |
+| [prompt-twice](https://github.com/MrYaqoob/prompt-twice) | A test of whether repeating the prompt helps small open models | Published: it helped two of four, only with the options before the question |
 | [ChatBot](https://github.com/MrYaqoob/ChatBot) | A support assistant that answers questions from a company's documents | Working, runs locally with no API key |
 | [Chess-AI](https://github.com/MrYaqoob/Chess-AI) | A chess player combining search with a model trained on Lichess games | Working, about level with Stockfish set to 1600 |
 
