@@ -7,7 +7,7 @@ I am working towards becoming an AI researcher, and I do that work in the open. 
 | Project | What it is | Status |
 | --- | --- | --- |
 | [ChatBot](https://github.com/MrYaqoob/ChatBot) | A support assistant that answers questions from a company's documents | Working, runs locally with no API key |
-| [Chess-AI](https://github.com/MrYaqoob/Chess-AI) | A chess player combining search with a model trained on Lichess games | Being repaired and measured |
+| [Chess-AI](https://github.com/MrYaqoob/Chess-AI) | A chess player combining search with a model trained on Lichess games | Working, about level with Stockfish set to 1600 |
 
 ## How I work
 
